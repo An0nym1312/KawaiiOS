@@ -198,17 +198,17 @@ KawaiiOS/
 
 | Key | Action |
 |-----|--------|
-| `SUPER + Q` | Open terminal |
+| `SUPER + UMSCHALT + ENTER` | Open terminal |
 | `SUPER + C` | Close window |
 | `SUPER + R` | Open launcher (Wofi) |
 | `SUPER + E` | Open file manager |
 | `SUPER + B` | Open browser |
 | `SUPER + L` | Lock screen |
 | `SUPER + V` | Toggle floating |
-| `SUPER + N` | Open notification center |
+| `SUPER + N` | Open NVIM |
 | `SUPER + T` | Open Btop |
 | `SUPER + 1-6` | Switch workspace |
-| `SUPER + SHIFT + 1-6` | Move window to workspace |
+| `SUPER + UMSCHALTTASTE + 1-6` | Move window to workspace |
 | `SUPER + Print` | Screenshot (region) |
 | `SUPER + arrows` | Move focus |
 
