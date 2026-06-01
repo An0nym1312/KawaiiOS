@@ -1,0 +1,154 @@
+/* =========================================================
+   🌸 KawaiiOS – WAYBAR STYLE
+   ========================================================= */
+
+/* ───────── COLOR SYSTEM ───────── */
+@define-color bg      rgba(18, 10, 26, 0.60);
+@define-color glass   rgba(26, 21, 37, 0.45);
+@define-color pink    #fb5abb;
+@define-color purple  #7c5cff;
+@define-color cyan    #4de6ff;
+@define-color gold    #fcbf5f;
+@define-color text    #f5eaff;
+@define-color muted   #caa6ff;
+@define-color border  rgba(251, 90, 187, 0.15);
+@define-color glow    rgba(77, 230, 255, 0.20);
+
+/* ───────── GLOBAL ───────── */
+* {
+  font-family: "JetBrainsMono Nerd Font", "Noto Sans", sans-serif;
+  font-size: 11px;
+  min-height: 0;
+  color: @text;
+}
+
+/* ───────── WAYBAR ───────── */
+window#waybar {
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  margin: 6px 8px 0px 8px;
+  padding: 0px;
+}
+
+/* ───────── GLASS MODULES ───────── */
+#clock,
+#network,
+#pulseaudio,
+#battery,
+#tray,
+#custom-usb,
+#custom-wifi,
+#custom-notifications {
+  background: @glass;
+  border-radius: 12px;
+  border: 1px solid @border;
+  padding: 3px 10px;
+  margin: 0 3px;
+  transition: all 0.2s ease;
+}
+
+#clock:hover,
+#network:hover,
+#pulseaudio:hover,
+#battery:hover,
+#tray:hover,
+#custom-usb:hover,
+#custom-wifi:hover,
+#custom-notifications:hover {
+  border: 1px solid @glow;
+  background: rgba(35, 25, 55, 0.55);
+}
+
+/* ───────── WORKSPACES ───────── */
+#workspaces button {
+  background: rgba(18, 10, 26, 0.20);
+  border-radius: 999px;
+  margin: 0 3px;
+  padding: 2px 10px;
+  color: @muted;
+  transition: all 0.2s ease;
+}
+
+#workspaces button.active {
+  background: rgba(251, 90, 187, 0.20);
+  border: 1px solid rgba(251, 90, 187, 0.40);
+  color: @pink;
+  box-shadow: 0 0 14px rgba(251, 90, 187, 0.25);
+}
+
+#workspaces button:hover {
+  background: rgba(124, 92, 255, 0.15);
+  color: @text;
+}
+
+/* ───────── CLOCK ───────── */
+#clock {
+  color: @cyan;
+  font-weight: 700;
+  font-size: 12px;
+}
+
+/* ───────── MPRIS ───────── */
+#mpris {
+  background: rgba(26, 21, 37, 0.50);
+  border-radius: 14px;
+  border: 1px solid rgba(251, 90, 187, 0.25);
+  padding: 3px 14px;
+  margin: 0 3px;
+  color: @cyan;
+  box-shadow: 0 0 10px rgba(251, 90, 187, 0.10);
+}
+
+#mpris:hover {
+  background: rgba(40, 25, 55, 0.55);
+  border: 1px solid rgba(251, 90, 187, 0.45);
+  box-shadow: 0 0 16px rgba(251, 90, 187, 0.20);
+}
+
+/* ───────── AUDIO ───────── */
+#pulseaudio.muted {
+  color: @gold;
+}
+
+/* ───────── BATTERY ───────── */
+#battery.warning {
+  color: @gold;
+  background: rgba(252, 191, 95, 0.12);
+}
+
+#battery.critical {
+  color: @pink;
+  background: rgba(251, 90, 187, 0.15);
+}
+
+/* ───────── POWER BUTTON ───────── */
+#custom-power {
+  background: linear-gradient(135deg, @pink, @purple);
+  color: #0b0b12;
+  font-weight: 700;
+  padding: 2px 14px;
+  border-radius: 999px;
+  box-shadow: 0 0 12px rgba(251, 90, 187, 0.25);
+  transition: all 0.2s ease;
+}
+
+#custom-power:hover {
+  box-shadow: 0 0 20px rgba(251, 90, 187, 0.40);
+}
+
+/* ───────── MENU ───────── */
+menu, menuitem {
+  font-size: 13px;
+  font-family: "JetBrainsMono Nerd Font";
+}
+
+menuitem {
+  padding: 6px 12px;
+}
+
+menuitem:hover {
+  background: linear-gradient(135deg, @pink, @purple);
+  color: #0b0b12;
+  border-radius: 8px;
+}

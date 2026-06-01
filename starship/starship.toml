@@ -1,0 +1,132 @@
+format = """
+[░▒▓](#fb5abb)\
+$username\
+[](bg:#fb5abb fg:#120a1a bold)\
+$hostname\
+$battery\
+$container\
+[](fg:#fb5abb bg:#7c5cff)\
+$directory\
+[](fg:#7c5cff bg:#2a1b3d)\
+$git_branch\
+$git_status\
+[](fg:#2a1b3d)\
+$fill\
+[](fg:#120a1a)\
+$nodejs\
+$python\
+$rust\
+$golang\
+$php\
+$jobs\
+$cmd_duration\
+$time\
+[](fg:#120a1a)\
+\n$character"""
+
+[fill]
+symbol = " "
+
+[jobs]
+number_threshold = 1
+style = "fg:#4de6ff bg:#120a1a"
+format = "[$symbol $number]($style)"
+
+[directory]
+style = "fg:#120a1a bold bg:#7c5cff"
+format = "[ $path ]($style)"
+truncation_length = 3
+truncation_symbol = "…/"
+
+[directory.substitutions]
+"Documents" = "󰧮"
+"Downloads" = "󰇚"
+"Music" = " "
+"Pictures" = " "
+
+[python]
+format = '[${symbol}(${version})($virtualenv )]($style)'
+style = "fg:#caa6ff bg:#120a1a"
+pyenv_version_name = true
+
+[nodejs]
+style = "fg:#4de6ff bg:#120a1a"
+format = '[ $symbol ($version) ]($style)'
+
+[rust]
+style = "fg:#fcbf5f bg:#120a1a"
+format = '[ $symbol ($version) ]($style)'
+
+[golang]
+style = "fg:#4de6ff bg:#120a1a"
+format = '[ $symbol ($version) ]($style)'
+
+[php]
+style = "fg:#fb5abb bg:#120a1a"
+format = '[ $symbol ($version) ]($style)'
+
+[time]
+disabled = false
+style = "fg:#fcbf5f bg:#120a1a"
+format = '[  $time ]($style)'
+
+[battery]
+full_symbol = "󰂄"
+charging_symbol = "󱊥 "
+discharging_symbol = "󰁺"
+format = "[ $symbol $percentage ]($style)"
+
+[[battery.display]]
+threshold = 11
+style = "bg:#fb5abb fg:#120a1a"
+
+[character]
+error_symbol = "[󰅖](bold #fb5abb) "
+success_symbol = "[󰼛](#4de6ff)"
+
+[cmd_duration]
+min_time = 10
+format = "[$symbol $duration]($style)"
+style = "fg:#f5e9ff bg:#120a1a"
+
+[git_branch]
+format = '[ $symbol $branch ]($style)'
+style = "fg:#caa6ff bg:#2a1b3d"
+ignore_branches = ['master', 'main']
+
+[git_status]
+format = '[($all_status$ahead_behind )]($style)'
+style = "fg:#fb5abb bg:#2a1b3d"
+
+[git_commit]
+commit_hash_length = 8
+style = "bold white"
+
+[git_state]
+format = '\([$state( $progress_current/$progress_total)]($style)\) '
+style = "bright-black"
+
+[hostname]
+ssh_only = false
+format = "[ $hostname]($style)"
+trim_at = "-"
+style = "fg:#f5e9ff bg:#fb5abb"
+
+[memory_usage]
+format = "$symbol[${ram}( | ${swap})]($style) "
+threshold = 0
+style = "#4de6ff"
+disabled = false
+
+[package]
+disabled = false
+
+[username]
+style_user = "fg:#120a1a bold bg:#fb5abb"
+style_root = "fg:#fb5abb bold bg:#fcbf5f"
+format = "[$user]($style)"
+show_always = true
+
+[container]
+format = '[$symbol \[$name\]]($style)'
+style = "fg:#120a1a bg:#fb5abb"

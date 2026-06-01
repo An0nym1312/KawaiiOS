@@ -1,0 +1,109 @@
+* {
+  font-family: "JetBrainsMono Nerd Font";
+  font-size: 14px;
+  border: none;
+  border-radius: 12px;
+}
+
+:root {
+  --surface: rgba(20, 11, 35, 0.78);
+  --surface-strong: rgba(20, 11, 35, 0.82);
+  --border: rgba(251, 90, 187, 0.18);
+  --accent: #fb5abb;
+  --text: #f5eaff;
+  --text-soft: #caa6ff
+}
+
+.notification {
+  background: var(--surface);
+  margin: 8px;
+  padding: 12px;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+}
+
+.notification-content {
+  background: transparent;
+  padding: 6px;
+}
+
+.notification-title {
+  color: var(--text);
+  font-weight: bold;
+  font-size: 15px;
+}
+
+.notification-body {
+  color: var(--text-soft);
+  margin-top: 4px;
+}
+
+.notification-default-action:hover {
+  background: rgba(251, 90, 187, 0.16);
+  border-radius: 12px;
+}
+
+.close-button {
+  background: transparent;
+  color: var(--accent);
+  margin: 4px;
+}
+
+.close-button:hover {
+  background: rgba(251, 90, 187, 0.15);
+}
+
+.control-center {
+  background: var(--surface-strong);
+  border-radius: 18px;
+  border: 1px solid var(--border);
+  padding: 14px;
+}
+
+.control-center-list {
+  background: transparent;
+}
+
+.control-center .notification-row {
+  margin: 6px 0;
+}
+
+.widget-title {
+  color: var(--text);
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.widget-dnd {
+  background: rgba(251, 90, 187, 0.12);
+  padding: 8px;
+  border-radius: 12px;
+  color: #ffffff;
+}
+
+.widget-dnd > switch {
+  background: rgba(255,255,255,0.1);
+  border-radius: 999px;
+}
+
+.widget-dnd > switch:checked {
+  background: #fb5abb;
+}
+
+.widget-buttons-grid {
+  margin-top: 10px;
+}
+
+.widget-buttons-grid > flowbox > flowboxchild > button {
+  background: rgba(255,255,255,0.06);
+  color: var(--text-soft);
+  margin: 6px;
+  padding: 8px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+}
+
+.widget-buttons-grid > flowbox > flowboxchild > button:hover {
+  background: rgba(251, 90, 187, 0.12);
+}

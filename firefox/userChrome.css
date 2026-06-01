@@ -1,0 +1,129 @@
+/* =========================================================
+   🌸 KawaiiOS – Firefox Theme
+   ========================================================= */
+
+@namespace url("http://www.mozilla.org/keymaster/gatekeeper/there.is.only.xul");
+
+/* ───────── VARIABLES ───────── */
+:root {
+  --kawaii-bg:       #120a1a;
+  --kawaii-bg2:      #1a1525;
+  --kawaii-bg3:      #2a1b3d;
+  --kawaii-pink:     #fb5abb;
+  --kawaii-purple:   #7c5cff;
+  --kawaii-cyan:     #4de6ff;
+  --kawaii-gold:     #fcbf5f;
+  --kawaii-text:     #f5eaff;
+  --kawaii-muted:    #caa6ff;
+  --kawaii-border:   rgba(251, 90, 187, 0.20);
+}
+
+/* ───────── MAIN TOOLBAR ───────── */
+#navigator-toolbox {
+  background: var(--kawaii-bg) !important;
+  border-bottom: 1px solid var(--kawaii-border) !important;
+}
+
+/* ───────── TABS ───────── */
+#tabbrowser-tabs {
+  --tab-selected-bgcolor: var(--kawaii-bg2) !important;
+}
+
+.tabbrowser-tab {
+  border-radius: 8px 8px 0 0 !important;
+}
+
+.tabbrowser-tab[selected] .tab-background {
+  background: linear-gradient(180deg, var(--kawaii-bg3), var(--kawaii-bg2)) !important;
+  border-top: 2px solid var(--kawaii-pink) !important;
+  border-radius: 8px 8px 0 0 !important;
+}
+
+.tabbrowser-tab:not([selected]):hover .tab-background {
+  background: var(--kawaii-bg2) !important;
+  border-top: 2px solid var(--kawaii-purple) !important;
+}
+
+.tab-label {
+  color: var(--kawaii-text) !important;
+  font-family: "JetBrainsMono Nerd Font" !important;
+  font-size: 12px !important;
+}
+
+.tabbrowser-tab[selected] .tab-label {
+  color: var(--kawaii-pink) !important;
+  font-weight: 700 !important;
+}
+
+/* ───────── URL BAR ───────── */
+#urlbar {
+  background: var(--kawaii-bg2) !important;
+  border: 1px solid var(--kawaii-border) !important;
+  border-radius: 12px !important;
+  color: var(--kawaii-text) !important;
+}
+
+#urlbar:focus-within {
+  border: 1px solid var(--kawaii-pink) !important;
+  box-shadow: 0 0 12px rgba(251, 90, 187, 0.25) !important;
+}
+
+#urlbar-background {
+  background: var(--kawaii-bg2) !important;
+  border: none !important;
+}
+
+/* ───────── URL BAR TEXT ───────── */
+#urlbar input {
+  color: var(--kawaii-text) !important;
+  font-family: "JetBrainsMono Nerd Font" !important;
+}
+
+/* ───────── TOOLBAR BUTTONS ───────── */
+.toolbarbutton-1 {
+  color: var(--kawaii-muted) !important;
+  border-radius: 8px !important;
+}
+
+.toolbarbutton-1:hover {
+  background: rgba(251, 90, 187, 0.12) !important;
+  color: var(--kawaii-pink) !important;
+}
+
+/* ───────── SIDEBAR ───────── */
+#sidebar-box {
+  background: var(--kawaii-bg) !important;
+  border-right: 1px solid var(--kawaii-border) !important;
+}
+
+/* ───────── FINDBAR ───────── */
+.findbar-container {
+  background: var(--kawaii-bg2) !important;
+  border-top: 1px solid var(--kawaii-border) !important;
+}
+
+/* ───────── COMPACT MODE ───────── */
+:root {
+  --tab-min-height: 30px !important;
+  --toolbarbutton-inner-padding: 5px !important;
+}
+
+/* ───────── NEW TAB BUTTON ───────── */
+#tabs-newtab-button {
+  color: var(--kawaii-muted) !important;
+}
+
+#tabs-newtab-button:hover {
+  color: var(--kawaii-pink) !important;
+  background: rgba(251, 90, 187, 0.12) !important;
+}
+
+/* ───────── SCROLLBAR ───────── */
+scrollbar {
+  width: 6px !important;
+}
+
+scrollbar thumb {
+  background: var(--kawaii-purple) !important;
+  border-radius: 3px !important;
+}

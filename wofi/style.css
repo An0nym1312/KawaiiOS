@@ -1,0 +1,71 @@
+/* =========================================================
+   🌸 KawaiiOS – WOFI STYLE
+   ========================================================= */
+
+* {
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 13px;
+}
+
+window {
+    margin: 0px;
+    border: 1px solid rgba(251, 90, 187, 0.25);
+    border-radius: 18px;
+    background-color: rgba(18, 10, 26, 0.75);
+}
+
+#outer-box {
+    margin: 10px;
+    padding: 10px;
+}
+
+#input {
+    margin: 10px;
+    padding: 12px;
+    border-radius: 12px;
+    background-color: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(251, 90, 187, 0.15);
+    color: #f5eaff;
+    transition: all 0.2s ease;
+}
+
+#input:focus {
+    border: 1px solid rgba(251, 90, 187, 0.55);
+    box-shadow: 0 0 12px rgba(251, 90, 187, 0.25);
+}
+
+#inner-box {
+    margin: 8px;
+    padding: 6px;
+}
+
+#entry {
+    padding: 10px;
+    margin: 4px;
+    border-radius: 12px;
+    background-color: transparent;
+    transition: all 0.15s ease;
+}
+
+#entry:hover {
+    background: rgba(251, 90, 187, 0.08);
+}
+
+#entry:selected {
+    background: linear-gradient(
+        135deg,
+        rgba(251, 90, 187, 0.30),
+        rgba(77, 230, 255, 0.15)
+    );
+    border: 1px solid rgba(251, 90, 187, 0.35);
+    box-shadow: 0 0 10px rgba(251, 90, 187, 0.18);
+}
+
+#entry image {
+    margin-right: 10px;
+    -gtk-icon-size: 22px;
+}
+
+scrollbar {
+    opacity: 0;
+}

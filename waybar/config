@@ -1,0 +1,131 @@
+{
+	"layer": "top",
+	"position": "top",
+	"exclusive": true,
+	"gtk-layer-shell": true,
+
+	"height": 30,
+	"spacing": 6,
+	"margin-top": 6,
+	"margin-bottom": 2,
+	"margin-left": 5,
+	"margin-right": 5,
+
+	"modules-left": [
+		"custom/power",
+		"hyprland/workspaces"
+	],
+
+	"modules-center": [
+		"clock"
+  	],
+
+  	"spacing": 8,
+
+	"modules-right": [
+		"mpris",
+    		"custom/notifications",
+    		"network",
+    		"pulseaudio",
+    		"battery",
+    		"custom/usb",
+		"custom/wifi"
+	],
+
+  	"hyprland/workspaces": {
+    	"all-outputs": true,
+    	"disable-scroll": false,
+    	"on-click": "activate",
+    	"format": "{icon}",
+    	"format-icons": {
+	"1": "",
+	"2": "",
+	"3": "",
+	"4": "",
+	"5": "󰛮",
+      	"6": "󰈙",
+	"7": "七",
+	"8": "八",
+	"9": "九",
+	"10": "拾",
+		"default": "零"
+    	},
+    	"persistent-workspaces": {
+    	"*": 6
+	}
+},
+
+"clock": {
+	"timezone": "Europe/Berlin",
+    	"format": "󰥔 {:%H:%M}",
+	"format-alt": " {:%Y-%m-%d}",
+    	"tooltip-format": " {:%Y-%m-%d \n󰥔 %A}"
+},
+
+"network": {
+	"format-wifi": " 󰸋 ",
+	"format-ethernet": " 󰈀 ",
+    	"format-disconnected": " 󰖪 ",
+    	"tooltip-format": "IP: {ipaddr}\nName: {essid}\nIF:{ifname}",
+    	"tooltip": true
+},
+
+"pulseaudio": {
+	"format": " 󰕾 ",
+	"format-muted": " 󰝟 ",
+	"tooltip-format": "{volume}%",
+	"scroll-step": 2,
+	"tooltip": true
+},
+
+"battery": {
+    	"format": "󰁹",
+	"format-full": "󰁹 満",
+	"format-charging": "󰂄 充電中",
+	"format-plugged": "󰚥 接続済み",
+	"tooltip-format": "{capacity}%",
+	"states": {
+		"warning": 30,
+		"critical": 20
+	},
+	"tooltip": true
+},
+
+
+
+"custom/power": {
+	"format": "  ",
+	"tooltip": "Power Menu",
+	"on-click": "~/.config/waybar/scripts/power_menu.sh"
+},
+
+"custom/notifications": {
+    	"format": "󰂚 {}",
+    	"return-type": "json",
+    	"exec-if": "which swaync-client",
+    	"exec": "swaync-client -swb",
+    	"on-click": "swaync-client -t",
+    	"on-click-right": "swaync-client -d",
+    	"escape": true
+},
+
+"mpris": {
+    "format": " {title}",
+    "format-paused": "󰏤 {title}",
+    "max-length": 20,
+
+    "tooltip-format": "{player}\n{title}\n{artist}",
+
+    "on-click": "playerctl play-pause",
+    "on-click-right": "spotify"
+},
+
+"custom/wifi": {
+  "format": "󰩠 ",
+  "on-click": "~/.config/waybar/scripts/wifi.sh"
+},
+"custom/usb": {
+  "format": "󱊞 ",
+  "on-click": "~/.config/waybar/scripts/usb.sh"
+}
+}

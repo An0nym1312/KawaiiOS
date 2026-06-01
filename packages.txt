@@ -1,0 +1,109 @@
+# =============================================================================
+# 🌸 KawaiiOS - Required Packages
+# Install with: yay -S --needed - < packages.txt
+# =============================================================================
+
+# Core
+base
+base-devel
+linux
+linux-firmware
+
+# Hyprland
+hyprland
+hyprlock
+hypridle
+hyprpaper
+xdg-desktop-portal-hyprland
+
+# Display & Login
+greetd
+greetd-regreet
+sddm
+sddm-sugar-candy-git
+
+# Bar & Notifications
+waybar
+swaync
+
+# Launcher
+wofi
+
+# Terminal
+kitty
+starship
+
+# Fonts
+ttf-jetbrains-mono-nerd
+ttf-meslo-nerd
+ttf-nerd-fonts-symbols
+noto-fonts
+noto-fonts-cjk
+noto-fonts-emoji
+otf-font-awesome
+
+# File Manager
+thunar
+udiskie
+
+# GTK Theme & Icons
+catppuccin-gtk-theme-mocha
+papirus-icon-theme
+bibata-cursor-theme
+nwg-look
+lxappearance
+
+# Audio
+pipewire-alsa
+pipewire-pulse
+pamixer
+pavucontrol
+
+# Media
+spotify
+spicetify-cli
+playerctl
+
+# Wallpaper
+awww
+
+# Screenshot
+grim
+slurp
+
+# System Tools
+btop
+fastfetch
+brightnessctl
+network-manager-applet
+networkmanager
+bluez-utils
+blueman
+power-profiles-daemon
+polkit-kde-agent
+
+# Clipboard
+wl-clipboard
+cliphist
+
+# Utilities
+git
+curl
+wget
+jq
+bat
+fd
+ripgrep
+fzf
+zoxide
+lsd
+tree
+
+# Editor
+neovim
+
+# Fonts rendering
+xdg-utils
+
+# Audio Visualizer
+cava

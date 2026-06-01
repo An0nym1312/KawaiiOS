@@ -1,0 +1,21 @@
+[general]
+bars = 0
+bar_width = 2
+bar_spacing = 1
+framerate = 60
+
+[color]
+method = gradient
+gradient = 1
+gradient_count = 4
+gradient_color_1 = '#7c5cff'
+gradient_color_2 = '#fb5abb'
+gradient_color_3 = '#4de6ff'
+gradient_color_4 = '#fcbf5f'
+
+[smoothing]
+noise_reduction = 77
+
+[output]
+method = ncurses
+channels = stereo

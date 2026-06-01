@@ -1,0 +1,18 @@
+width=500
+height=340
+
+location=center
+show=drun
+prompt=󰣇 run
+
+filter_rate=100
+allow_markup=true
+term=kitty
+
+no_actions=true
+halign=fill
+orientation=vertical
+
+layer=overlay
+sort_order=alphabetical
+gtk_dark=true
