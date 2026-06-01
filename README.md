@@ -123,7 +123,7 @@ yay -S --needed - < packages.txt
 ### Install Dotfiles
 
 ```bash
-git clone https://github.com/yourusername/KawaiiOS.git
+git clone https://github.com/An0nym1312/KawaiiOS.git
 cd KawaiiOS
 chmod +x install.sh
 ./install.sh
